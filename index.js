@@ -44,7 +44,7 @@ const app = express();
 app.disable("x-powered-by");
 
 const allowedOrigins = new Set([
-    "https://ninjaxpanel-rr9.web.app"
+    "https://peppy-darkgray-dinosaur-23.hostingersite.com"
 ]);
 
 app.use((req, res, next) => {
